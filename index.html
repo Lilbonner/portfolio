@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Портфолио Данияра Насирова</title>
-<meta name="description" content="Daniyar Nasirov — game projects portfolio: Domain Monsters, Battle Chess, Night Train, Shipyard, Verdigri. Specs, balance data, screenshots. RU / EN.">
+<meta name="description" content="Daniyar Nasirov — game projects portfolio: Domain Monsters, Battle Chess, Night Train, Shipyard, Verdigri, plus the Ignis' Lair 3D web demo. Specs, balance data, screenshots. RU / EN.">
 <meta property="og:title" content="Daniyar Nasirov — Game Projects Portfolio">
 <meta property="og:description" content="Five game projects with specs, balance data and screenshots. Russian and English.">
 <meta property="og:type" content="website">
@@ -210,6 +210,7 @@
       <a href="#night-train"><span class="ru">Ночной поезд</span><span class="en">Night Train</span></a>
       <a href="#verf"><span class="ru">Верфь</span><span class="en">Shipyard</span></a>
       <a href="#verdigri"><span class="ru">Вердигри</span><span class="en">Verdigri</span></a>
+      <a href="#ignis"><span class="ru">Логово Игниса</span><span class="en">Ignis' Lair</span></a>
       <a href="#process"><span class="ru">Как я работаю</span><span class="en">How I work</span></a>
     </nav>
     <div class="lang" role="group" aria-label="Language">
@@ -242,8 +243,8 @@
     <div><b>120</b><span class="ru">воспроизводимых прогонов экономики Верфи на 90 дней</span><span class="en">reproducible 90-day economy runs for Shipyard</span></div>
   </div>
   <p class="team-note">
-    <span class="ru">Battle Chess — личный проект. Остальные сделаны в команде из двух человек; в Domain Monsters, Верфи и Вердигри концепции, GDD, спецификации и решения по балансу — мои.</span>
-    <span class="en">Battle Chess is a solo project. The others were built by a team of two; for Domain Monsters, Shipyard and Verdigri the concepts, GDDs, specs and balance decisions are mine.</span>
+    <span class="ru">Battle Chess и веб-демо «Логово Игниса» — личные проекты. Остальные сделаны в команде из двух человек; в Domain Monsters, Верфи и Вердигри концепции, GDD, спецификации и решения по балансу — мои.</span>
+    <span class="en">Battle Chess and the Ignis' Lair web demo are solo projects. The others were built by a team of two; for Domain Monsters, Shipyard and Verdigri the concepts, GDDs, specs and balance decisions are mine.</span>
   </p>
 
   <!-- ===================== DOMAIN MONSTERS ===================== -->
@@ -762,6 +763,94 @@
             <tr><td>Ren'Py</td><td>Python DSL</td><td><span class="ru">встроенный lint</span><span class="en">built-in lint</span></td><td><span class="ru">hot-reload, автотесты</span><span class="en">hot-reload, autotests</span></td></tr>
           </tbody>
         </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== IGNIS' LAIR ===================== -->
+  <section class="project" id="ignis">
+    <div class="p-head">
+      <div>
+        <div class="p-tag"><span class="ru">Веб-демо · 3D и моушн</span><span class="en">Web demo · 3D and motion</span></div>
+        <h2><span class="ru">Логово Игниса</span><span class="en">Ignis' Lair</span></h2>
+        <p class="lede">
+          <span class="ru">Лендинг в стиле D&amp;D: 3D-дракон со скелетом и анимациями следит за курсором и дышит огнём, бросок d20 по правилам 5e отнимает у него HP, а бестиарий раскрывает карточки в лист характеристик.</span>
+          <span class="en">A D&amp;D-themed landing page: a rigged, animated 3D dragon tracks the cursor and breathes fire, a d20 roll under 5e rules takes away its HP, and a bestiary expands cards into stat blocks.</span>
+        </p>
+      </div>
+      <dl class="facts">
+        <div><dt><span class="ru">Роль</span><span class="en">Role</span></dt><dd><span class="ru">разработка, личный проект; код — с Claude Code</span><span class="en">development, solo project; code written with Claude Code</span></dd></div>
+        <div><dt><span class="ru">Стек</span><span class="en">Stack</span></dt><dd>Next.js, TypeScript, React Three Fiber, GSAP, Motion, Blender</dd></div>
+        <div><dt><span class="ru">Демо</span><span class="en">Demo</span></dt><dd><a href="https://lilbonner.github.io/D-D-dice/">lilbonner.github.io/D-D-dice</a></dd></div>
+        <div><dt><span class="ru">Код</span><span class="en">Code</span></dt><dd><a href="https://github.com/Lilbonner/D-D-dice">github.com/Lilbonner/D-D-dice</a></dd></div>
+        <div><dt><span class="ru">Год</span><span class="en">Year</span></dt><dd>2026</dd></div>
+      </dl>
+    </div>
+
+    <div class="media">
+      <figure>
+        <img src="img/ig-fire.jpg" width="1600" height="900" loading="lazy" alt="Hero screen: a red dragon with spread wings breathes a stream of fire towards the viewer; on the left the headline “Wake the dragon” and an HP badge">
+        <figcaption><span class="ru"><span class="kind">Скриншот.</span> Клик по дракону: анимация «выдох», огонь — 160 частиц в одном InstancedMesh, один draw call.</span><span class="en"><span class="kind">Screenshot.</span> Clicking the dragon: the “breath” animation; the fire is 160 particles in one InstancedMesh, a single draw call.</span></figcaption>
+      </figure>
+      <div class="side">
+        <figure>
+          <img src="img/ig-battle.jpg" width="1600" height="900" loading="lazy" alt="Battle section: a d20 with gold numbers showing 7 above a rune ring, the result “14 — miss”, the dragon's HP bar and a roll log">
+          <figcaption><span class="ru"><span class="kind">Скриншот.</span> Бросок d20: GSAP поворачивает кость так, что выпавшая грань смотрит в камеру.</span><span class="en"><span class="kind">Screenshot.</span> A d20 roll: GSAP turns the die so the rolled face points at the camera.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="img/ig-bestiary.jpg" width="1600" height="900" loading="lazy" alt="Bestiary: the dragon's card expanded into a stat block with armor class, hit points and six ability scores">
+          <figcaption><span class="ru"><span class="kind">Скриншот.</span> Бестиарий: карточка раскрывается в статблок через shared layout.</span><span class="en"><span class="kind">Screenshot.</span> Bestiary: a card expands into a stat block via a shared layout animation.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+    <p class="credit"><span class="ru">3D-модель дракона сгенерирована в Tripo AI; скелет хвоста, анимации и оптимизация — мои, скриптами в Blender.</span><span class="en">The dragon's 3D model was generated with Tripo AI; the tail rig, animations and optimization are mine, scripted in Blender.</span></p>
+
+    <div class="cols">
+      <div>
+        <h3><span class="ru">Что сделано</span><span class="en">What I built</span></h3>
+        <ul class="did ru">
+          <li><b>Дракон в R3F:</b> GLB через <code>useGLTF</code> в <code>Suspense</code>, четыре анимации (парение, взмахи, выдох, поражение) с плавными переходами; голова следит за курсором поверх анимации.</li>
+          <li><b>Бросок d20:</b> цифры на гранях — своя UV-развёртка и одна текстура; GSAP-таймлайн кувыркает кость и кладёт выпавшую грань к камере (кватернионы).</li>
+          <li><b>Скролл:</b> секция боя закреплена ScrollTrigger'ом, скролл подводит камеру к столу; рендер только по изменению (<code>frameloop="demand"</code>).</li>
+          <li><b>Интерфейс на Motion:</b> счётчик результата без перерисовок React, тряска полоски HP, лог бросков с exit-анимацией, shared layout в бестиарии.</li>
+          <li><b>Доступность и скорость:</b> prefers-reduced-motion, адаптив до 375px, статический экспорт на GitHub Pages, ни одного запроса к чужим доменам.</li>
+        </ul>
+        <ul class="did en">
+          <li><b>The dragon in R3F:</b> a GLB via <code>useGLTF</code> inside <code>Suspense</code>, four animations (hover, flap, breath, defeat) with cross-fades; the head tracks the cursor on top of the animation.</li>
+          <li><b>The d20 roll:</b> face numbers come from a custom UV layout and a single texture; a GSAP timeline tumbles the die and lands the rolled face towards the camera (quaternions).</li>
+          <li><b>Scroll:</b> the battle section is pinned with ScrollTrigger and scrolling brings the camera to the table; rendering happens only on change (<code>frameloop="demand"</code>).</li>
+          <li><b>UI in Motion:</b> a result counter without React re-renders, an HP bar shake, a roll log with exit animations, a shared layout in the bestiary.</li>
+          <li><b>Accessibility and speed:</b> prefers-reduced-motion, responsive down to 375px, a static export on GitHub Pages, zero requests to third-party domains.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="spec">
+          <div class="spec-id"><span><b><span class="ru">Пайплайн модели</span><span class="en">Model pipeline</span></b> <span class="ru">· от генерации до браузера</span><span class="en">· from generation to the browser</span></span><span class="ru">скрипты в репозитории</span><span class="en">scripts in the repo</span></div>
+          <div class="tbl">
+            <table class="ru">
+              <thead><tr><th>Шаг</th><th>Что делает</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td>Tripo AI: сетка, текстуры 8K и авториг без анимаций — 17,8 МБ</td></tr>
+                <tr><td>2</td><td>распаковка meshopt (Blender 5.1 её не читает), масштаб, понятные имена костей</td></tr>
+                <tr><td>3</td><td>кости хвоста по геодезическому расстоянию вдоль меша: хвост закручен, по прямой его не разметить</td></tr>
+                <tr><td>4</td><td>четыре анимации, точка пасти для огня, текстуры 8K → 2K WebP</td></tr>
+                <tr><td>5</td><td>снова meshopt и квантование — 2 МБ; в браузере распаковывает drei, без CDN</td></tr>
+              </tbody>
+            </table>
+            <table class="en">
+              <thead><tr><th>Step</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td>Tripo AI: mesh, 8K textures and an auto-rig without animations — 17.8 MB</td></tr>
+                <tr><td>2</td><td>decode meshopt (Blender 5.1 can't read it), rescale, give bones meaningful names</td></tr>
+                <tr><td>3</td><td>tail bones from geodesic distance along the mesh: the tail is curled, so straight-line distance won't do</td></tr>
+                <tr><td>4</td><td>four animations, a mouth point for the fire, textures 8K → 2K WebP</td></tr>
+                <tr><td>5</td><td>meshopt and quantization again — 2 MB; drei decodes it in the browser, no CDN</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="ru" style="margin-top:10px"><b>Баг, который стоило найти:</b> голова дракона иногда начинала крутиться. AnimationMixer не перезаписывает кость, если значение в клипе не изменилось, — и доворот за курсором накапливался. Решение: откатывать его до обновления миксера.</p>
+          <p class="en" style="margin-top:10px"><b>A bug worth finding:</b> the dragon's head would sometimes start spinning. AnimationMixer skips writing a bone whose clip value hasn't changed, so the cursor-tracking offset accumulated. The fix: undo it before the mixer updates.</p>
+        </div>
       </div>
     </div>
   </section>
